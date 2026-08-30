@@ -1,8 +1,8 @@
 # 🎓 Sistema de Gestão Escolar em Python
 
-Projeto de backend desenvolvido em Python com foco em **Programação Orientada a Objetos (POO)**, modelagem de sistemas e aplicação de regras de negócio em um cenário real de gestão acadêmica.
+Projeto de backend desenvolvido em Python com foco em **Programação Orientada a Objetos (POO)**, modelagem de sistemas e aplicação de regras de negócio em um cenário real de gestão acadêmica. Projeto desenvolvido para a materia Programação I, do 2° ano do Ensino Médio Integrado.
 
-📅 **Desenvolvido em:** Dezembro de 2025
+📅 **Desenvolvido em:** Dezembro de 2024
 
 ---
 
